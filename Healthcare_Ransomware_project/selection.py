@@ -86,5 +86,3 @@ selected[columns].to_csv(
     folder / "selected_incidents.csv",
     index=False
 )
-
-print("Selected incidents exported successfully!")
